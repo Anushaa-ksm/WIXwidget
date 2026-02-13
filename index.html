@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- 🌸 START SCREEN -->
+<div class="box start-screen" id="start">
+  <h1 class="logo">WIX</h1>
+  <p class="tagline">LET’S GET YOU COVERED</p>
+
+  <div class="pixel">🧍‍♀️</div>
+
+  <button class="start-btn" onclick="enterApp()">START</button>
+
+  <div class="controller">🎮</div>
+</div>
+
+<!-- 🎮 DASHBOARD -->
+<div class="box hidden" id="home">
+  <h2 class="game-on">✨ GAME ON ✨</h2>
+
+  <div class="grid">
+    <div class="card" onclick="openNotes()">📝<span>NOTES</span></div>
+    <div class="card" onclick="openStopwatch()">⏱<span>STOPWATCH</span></div>
+    <div class="card" onclick="openWater()">💧<span>WATER</span></div>
+    <div class="card">📱<span>SCREENTIME</span></div>
+  </div>
+
+  <div class="car">🚗</div>
+</div>
+
+<!-- 💧 WATER MODULE -->
+<div class="box hidden" id="water">
+  <h2>WATER 💧</h2>
+
+  <div class="water-face">💧</div>
+
+  <p class="water-text">DRINK WATER</p>
+  <p class="water-sub">ONLY FEW LITRES</p>
+  <p class="water-sub">8 LITRES EVERYDAY</p>
+
+  <div class="progress">
+    <div id="bar"></div>
+  </div>
+
+  <p id="count">0 glasses today</p>
+  <p id="water-msg"></p>
+
+  <button class="back-btn" onclick="goHome()">⬅ Back</button>
+</div>
+
+
+<div id="notesModule" class="hidden">
+  <h2>Notes</h2>
+
+  <button onclick="newNote()">➕ New</button>
+
+  <textarea id="noteInput" placeholder="Write your note..."></textarea>
+
+  <button onclick="saveNote()">Save</button>
+
+  <div id="notesList"></div>
+
+  <button onclick="goHome()">⬅ Back</button>
+</div>
+
+
+
+<script type="module" src="renderer.js"></script>
+</body>
+</html>

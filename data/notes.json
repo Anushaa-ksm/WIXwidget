@@ -1,0 +1,13 @@
+WIDGET/
+│
+├─ data/
+│   └─ notes.json
+│
+├─ node_modules/
+│
+├─ index.html      ✅ MAIN UI
+├─ main.js         ✅ ELECTRON WINDOW
+├─ renderer.js     ✅ LOGIC
+├─ styles.css      ✅ UI STYLES
+├─ package.json
+└─ package-lock.json
